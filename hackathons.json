@@ -1,48 +1,6 @@
 {
   "hackathons": [
     {
-      "id": 31484,
-      "title": "2026-2027 Fall ESE Senior Design",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Amy Gutman Hall"
-      },
-      "open_state": "open",
-      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "analytics_identifier": "2026-2027 Fall ESE Senior Design (31484)",
-      "url": "https://ese4500f26.devpost.com/",
-      "time_left_to_submission": "3 days left",
-      "submission_period_dates": "Sep 22 - Dec 07, 2026",
-      "themes": [
-        {
-          "id": 5,
-          "name": "AR/VR"
-        },
-        {
-          "id": 3,
-          "name": "Fintech"
-        },
-        {
-          "id": 24,
-          "name": "Quantum"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>0</span>",
-      "prizes_counts": {
-        "cash": 0,
-        "other": 1
-      },
-      "registrations_count": 134,
-      "featured": false,
-      "organization_name": "university of pennsylvania",
-      "winners_announced": false,
-      "submission_gallery_url": "https://ese4500f26.devpost.com/project-gallery",
-      "start_a_submission_url": "https://ese4500f26.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 32310,
       "title": "Code of Law: The Legal Tech Hackathon",
       "displayed_location": {
@@ -53,7 +11,7 @@
       "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
       "analytics_identifier": "Code of Law: The Legal Tech Hackathon (32310)",
       "url": "https://ucl-legal-tech-hackathon.devpost.com/",
-      "time_left_to_submission": "4 days left",
+      "time_left_to_submission": "3 days left",
       "submission_period_dates": "Dec 03 - 10, 2026",
       "themes": [
         {
@@ -74,7 +32,7 @@
         "cash": 0,
         "other": 1
       },
-      "registrations_count": 3,
+      "registrations_count": 4,
       "featured": false,
       "organization_name": "UCL Data Science Society",
       "winners_announced": false,
@@ -82,6 +40,48 @@
       "start_a_submission_url": "https://ucl-legal-tech-hackathon.devpost.com/challenges/start_a_submission",
       "invite_only": true,
       "eligibility_requirement_invite_only_description": "UCL students only",
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32276,
+      "title": "Circuitbreak 2026: Software Hackathon",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Gear Innovative International School"
+      },
+      "open_state": "open",
+      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "analytics_identifier": "Circuitbreak 2026: Software Hackathon (32276)",
+      "url": "https://circuitbreak-2026.devpost.com/",
+      "time_left_to_submission": "about 19 hours left",
+      "submission_period_dates": "Dec 08, 2026",
+      "themes": [
+        {
+          "id": 22,
+          "name": "Open Ended"
+        },
+        {
+          "id": 9,
+          "name": "Cybersecurity"
+        },
+        {
+          "id": 19,
+          "name": "Education"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>0</span>",
+      "prizes_counts": {
+        "cash": 0,
+        "other": 1
+      },
+      "registrations_count": 2,
+      "featured": false,
+      "organization_name": "GEAR Club",
+      "winners_announced": false,
+      "submission_gallery_url": "https://circuitbreak-2026.devpost.com/project-gallery",
+      "start_a_submission_url": "https://circuitbreak-2026.devpost.com/challenges/start_a_submission",
+      "invite_only": true,
+      "eligibility_requirement_invite_only_description": "Students in Grades 5-8 at GEAR",
       "managed_by_devpost_badge": false
     },
     {
@@ -95,7 +95,7 @@
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/362/034/datas/medium_square.png",
       "analytics_identifier": "Open Sourcery F26 Showcase (31468)",
       "url": "https://open-sourcery-f26-showcase.devpost.com/",
-      "time_left_to_submission": "7 days left",
+      "time_left_to_submission": "4 days left",
       "submission_period_dates": "Dec 04 - 11, 2026",
       "themes": [
         {
@@ -108,7 +108,7 @@
         "cash": 0,
         "other": 4
       },
-      "registrations_count": 1,
+      "registrations_count": 2,
       "featured": false,
       "organization_name": "Open Sourcery",
       "winners_announced": false,
@@ -150,7 +150,7 @@
         "cash": 9,
         "other": 1
       },
-      "registrations_count": 567,
+      "registrations_count": 586,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -234,7 +234,7 @@
         "cash": 3,
         "other": 0
       },
-      "registrations_count": 66,
+      "registrations_count": 68,
       "featured": false,
       "organization_name": "HackStorm",
       "winners_announced": false,
@@ -276,7 +276,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 54,
+      "registrations_count": 56,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -318,7 +318,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 53,
+      "registrations_count": 55,
       "featured": false,
       "organization_name": "BearHacks",
       "winners_announced": false,
@@ -371,6 +371,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 30163,
+      "title": "H.A.R.D. Hack 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "University of California - Jacobs Hall"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "analytics_identifier": "H.A.R.D. Hack 2027 (30163)",
+      "url": "https://h-a-r-d-hack-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 30 - 31, 2027",
+      "themes": [
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        },
+        {
+          "id": 19,
+          "name": "Education"
+        },
+        {
+          "id": 16,
+          "name": "Health"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>300</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 42,
+      "featured": false,
+      "organization_name": "HKN (Eta Kappa Nu)",
+      "winners_announced": false,
+      "submission_gallery_url": "https://h-a-r-d-hack-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://h-a-r-d-hack-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 31918,
       "title": "HackTCNJ 2027",
       "displayed_location": {
@@ -399,10 +441,10 @@
       ],
       "prize_amount": "$<span data-currency-value>0</span>",
       "prizes_counts": {
-        "cash": 0,
-        "other": 1
+        "cash": 1,
+        "other": 0
       },
-      "registrations_count": 38,
+      "registrations_count": 40,
       "featured": false,
       "organization_name": "HackTCNJ",
       "winners_announced": false,
@@ -455,48 +497,6 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 30163,
-      "title": "H.A.R.D. Hack 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "University of California - Jacobs Hall"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "analytics_identifier": "H.A.R.D. Hack 2027 (30163)",
-      "url": "https://h-a-r-d-hack-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 30 - 31, 2027",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 19,
-          "name": "Education"
-        },
-        {
-          "id": 16,
-          "name": "Health"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>300</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 37,
-      "featured": false,
-      "organization_name": "HKN (Eta Kappa Nu)",
-      "winners_announced": false,
-      "submission_gallery_url": "https://h-a-r-d-hack-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://h-a-r-d-hack-2027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 31681,
       "title": "Decisions Modeling for Greater Philadelphia",
       "displayed_location": {
@@ -528,7 +528,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 31,
+      "registrations_count": 32,
       "featured": false,
       "organization_name": "Pennovation Works",
       "winners_announced": false,
@@ -566,7 +566,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 29,
+      "registrations_count": 30,
       "featured": false,
       "organization_name": "NTU Women In Tech",
       "winners_announced": false,
@@ -608,7 +608,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 22,
+      "registrations_count": 25,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -681,8 +681,8 @@
       ],
       "prize_amount": "$<span data-currency-value>0</span>",
       "prizes_counts": {
-        "cash": 0,
-        "other": 1
+        "cash": 1,
+        "other": 0
       },
       "registrations_count": 18,
       "featured": false,
@@ -690,6 +690,48 @@
       "winners_announced": false,
       "submission_gallery_url": "https://goathacks-2027.devpost.com/project-gallery",
       "start_a_submission_url": "https://goathacks-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 27509,
+      "title": "hack::peel 2026",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "The Woodlands Secondary School"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/714/459/datas/medium_square.png",
+      "analytics_identifier": "hack::peel 2026 (27509)",
+      "url": "https://hack-peel.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Dec 12 - 13, 2026",
+      "themes": [
+        {
+          "id": 19,
+          "name": "Education"
+        },
+        {
+          "id": 22,
+          "name": "Open Ended"
+        },
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        }
+      ],
+      "prize_amount": "$CAD <span data-currency-value>100</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 6
+      },
+      "registrations_count": 17,
+      "featured": false,
+      "organization_name": "Absolute Robotics #4308",
+      "winners_announced": false,
+      "submission_gallery_url": "https://hack-peel.devpost.com/project-gallery",
+      "start_a_submission_url": "https://hack-peel.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -779,48 +821,6 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 27509,
-      "title": "hack::peel 2026",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "The Woodlands Secondary School"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/714/459/datas/medium_square.png",
-      "analytics_identifier": "hack::peel 2026 (27509)",
-      "url": "https://hack-peel.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Dec 12 - 13, 2026",
-      "themes": [
-        {
-          "id": 19,
-          "name": "Education"
-        },
-        {
-          "id": 22,
-          "name": "Open Ended"
-        },
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        }
-      ],
-      "prize_amount": "$CAD <span data-currency-value>100</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 6
-      },
-      "registrations_count": 13,
-      "featured": false,
-      "organization_name": "Absolute Robotics #4308",
-      "winners_announced": false,
-      "submission_gallery_url": "https://hack-peel.devpost.com/project-gallery",
-      "start_a_submission_url": "https://hack-peel.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 32027,
       "title": "Civic Hacks 2027",
       "displayed_location": {
@@ -894,7 +894,7 @@
         "cash": 0,
         "other": 1
       },
-      "registrations_count": 10,
+      "registrations_count": 12,
       "featured": false,
       "organization_name": "university of virginia",
       "winners_announced": false,
@@ -936,7 +936,7 @@
         "cash": 2,
         "other": 0
       },
-      "registrations_count": 10,
+      "registrations_count": 12,
       "featured": false,
       "organization_name": "UBC BizTech",
       "winners_announced": false,
@@ -944,6 +944,82 @@
       "start_a_submission_url": "https://forgehacks-biztech.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32320,
+      "title": "Interloop AI Hackathon",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Gurugram, Delhi NCR (Exact Venue TBA)"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/122/197/datas/medium_square.png",
+      "analytics_identifier": "Interloop AI Hackathon (32320)",
+      "url": "https://interloop-ai-hackathon.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 01 - 07, 2027",
+      "themes": [
+        {
+          "id": 9,
+          "name": "Cybersecurity"
+        },
+        {
+          "id": 20,
+          "name": "E-commerce/Retail"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        }
+      ],
+      "prize_amount": "₹ <span data-currency-value>65,000</span>",
+      "prizes_counts": {
+        "cash": 2,
+        "other": 1
+      },
+      "registrations_count": 10,
+      "featured": false,
+      "organization_name": "Interloop Consulting",
+      "winners_announced": false,
+      "submission_gallery_url": "https://interloop-ai-hackathon.devpost.com/project-gallery",
+      "start_a_submission_url": "https://interloop-ai-hackathon.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32102,
+      "title": "VisionHacks",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Oakville, Canada"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/988/datas/medium_square.png",
+      "analytics_identifier": "VisionHacks (32102)",
+      "url": "https://visionhacks.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 30, 2027",
+      "themes": [
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        }
+      ],
+      "prize_amount": "$CAD <span data-currency-value>3,500</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 10,
+      "featured": false,
+      "organization_name": "Inference Labs",
+      "winners_announced": false,
+      "submission_gallery_url": "https://visionhacks.devpost.com/project-gallery",
+      "start_a_submission_url": "https://visionhacks.devpost.com/challenges/start_a_submission",
+      "invite_only": true,
+      "eligibility_requirement_invite_only_description": "Accepted hackers on visionhacks.com/apply!",
       "managed_by_devpost_badge": false
     },
     {
@@ -982,40 +1058,6 @@
       "start_a_submission_url": "https://henhacks2027.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32102,
-      "title": "VisionHacks",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Oakville, Canada"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/988/datas/medium_square.png",
-      "analytics_identifier": "VisionHacks (32102)",
-      "url": "https://visionhacks.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 30, 2027",
-      "themes": [
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        }
-      ],
-      "prize_amount": "$CAD <span data-currency-value>3,000</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 9,
-      "featured": false,
-      "organization_name": "Inference Labs",
-      "winners_announced": false,
-      "submission_gallery_url": "https://visionhacks.devpost.com/project-gallery",
-      "start_a_submission_url": "https://visionhacks.devpost.com/challenges/start_a_submission",
-      "invite_only": true,
-      "eligibility_requirement_invite_only_description": "Accepted hackers on visionhacks.com/apply!",
       "managed_by_devpost_badge": false
     },
     {
@@ -1061,43 +1103,43 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 32320,
-      "title": "Interloop AI Hackathon",
+      "id": 32304,
+      "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
       "displayed_location": {
         "icon": "map-marker-alt",
-        "location": "Delhi NCR"
+        "location": "Highline Beta Hub"
       },
       "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/081/815/datas/medium_square.png",
-      "analytics_identifier": "Interloop AI Hackathon (32320)",
-      "url": "https://interloop-ai-hackathon.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/716/datas/medium_square.png",
+      "analytics_identifier": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0 (32304)",
+      "url": "https://atmhackathon.devpost.com/",
       "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 01 - 07, 2027",
+      "submission_period_dates": "Feb 21 - 28, 2027",
       "themes": [
         {
-          "id": 9,
-          "name": "Cybersecurity"
+          "id": 1,
+          "name": "Blockchain"
         },
         {
-          "id": 20,
-          "name": "E-commerce/Retail"
+          "id": 3,
+          "name": "Fintech"
         },
         {
           "id": 6,
           "name": "Machine Learning/AI"
         }
       ],
-      "prize_amount": "₹ <span data-currency-value>100,000</span>",
+      "prize_amount": "$CAD <span data-currency-value>2,223</span>",
       "prizes_counts": {
-        "cash": 1,
+        "cash": 3,
         "other": 0
       },
-      "registrations_count": 8,
+      "registrations_count": 9,
       "featured": false,
-      "organization_name": "Interloop Consulting",
+      "organization_name": "Caitlin Carter",
       "winners_announced": false,
-      "submission_gallery_url": "https://interloop-ai-hackathon.devpost.com/project-gallery",
-      "start_a_submission_url": "https://interloop-ai-hackathon.devpost.com/challenges/start_a_submission",
+      "submission_gallery_url": "https://atmhackathon.devpost.com/project-gallery",
+      "start_a_submission_url": "https://atmhackathon.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1131,8 +1173,8 @@
       ],
       "prize_amount": "$<span data-currency-value>3,600</span>",
       "prizes_counts": {
-        "cash": 8,
-        "other": 1
+        "cash": 1,
+        "other": 0
       },
       "registrations_count": 8,
       "featured": false,
@@ -1225,6 +1267,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 30402,
+      "title": "nwHacks 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "UBC LSI Life Sciences Institute"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/963/112/datas/medium_square.png",
+      "analytics_identifier": "nwHacks 2027 (30402)",
+      "url": "https://nwhacks-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 16 - 17, 2027",
+      "themes": [
+        {
+          "id": 25,
+          "name": "Web"
+        },
+        {
+          "id": 22,
+          "name": "Open Ended"
+        },
+        {
+          "id": 13,
+          "name": "Social Good"
+        }
+      ],
+      "prize_amount": "$CAD <span data-currency-value>1,000</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 6,
+      "featured": false,
+      "organization_name": "nwPlus",
+      "winners_announced": false,
+      "submission_gallery_url": "https://nwhacks-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://nwhacks-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 30853,
       "title": ".devHacks 2027",
       "displayed_location": {
@@ -1258,48 +1342,6 @@
       "winners_announced": false,
       "submission_gallery_url": "https://devhacks-2027.devpost.com/project-gallery",
       "start_a_submission_url": "https://devhacks-2027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32304,
-      "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Highline Beta Hub"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/716/datas/medium_square.png",
-      "analytics_identifier": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0 (32304)",
-      "url": "https://atmhackathon.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 21 - 28, 2027",
-      "themes": [
-        {
-          "id": 1,
-          "name": "Blockchain"
-        },
-        {
-          "id": 3,
-          "name": "Fintech"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        }
-      ],
-      "prize_amount": "$CAD <span data-currency-value>2,223</span>",
-      "prizes_counts": {
-        "cash": 3,
-        "other": 0
-      },
-      "registrations_count": 6,
-      "featured": false,
-      "organization_name": "Caitlin Carter",
-      "winners_announced": false,
-      "submission_gallery_url": "https://atmhackathon.devpost.com/project-gallery",
-      "start_a_submission_url": "https://atmhackathon.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1389,6 +1431,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 32293,
+      "title": "Columbia DevFest 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Columbia University"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/058/694/datas/medium_square.png",
+      "analytics_identifier": "Columbia DevFest 2027 (32293)",
+      "url": "https://columbia-devfest-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Feb 06 - 07, 2027",
+      "themes": [
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        },
+        {
+          "id": 11,
+          "name": "Productivity"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>0</span>",
+      "prizes_counts": {
+        "cash": 0,
+        "other": 1
+      },
+      "registrations_count": 5,
+      "featured": false,
+      "organization_name": "Application Development Initiative (ADI)",
+      "winners_announced": false,
+      "submission_gallery_url": "https://columbia-devfest-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://columbia-devfest-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 31978,
       "title": "checkpoint journeys — hanoi",
       "displayed_location": {
@@ -1426,90 +1510,6 @@
       "winners_announced": false,
       "submission_gallery_url": "https://checkpoint-journeys-hanoi.devpost.com/project-gallery",
       "start_a_submission_url": "https://checkpoint-journeys-hanoi.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 30402,
-      "title": "nwHacks 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "UBC LSI Life Sciences Institute"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/963/112/datas/medium_square.png",
-      "analytics_identifier": "nwHacks 2027 (30402)",
-      "url": "https://nwhacks-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 16 - 17, 2027",
-      "themes": [
-        {
-          "id": 25,
-          "name": "Web"
-        },
-        {
-          "id": 22,
-          "name": "Open Ended"
-        },
-        {
-          "id": 13,
-          "name": "Social Good"
-        }
-      ],
-      "prize_amount": "$CAD <span data-currency-value>1,000</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 4,
-      "featured": false,
-      "organization_name": "nwPlus",
-      "winners_announced": false,
-      "submission_gallery_url": "https://nwhacks-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://nwhacks-2027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32293,
-      "title": "Columbia DevFest 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Columbia University"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/058/694/datas/medium_square.png",
-      "analytics_identifier": "Columbia DevFest 2027 (32293)",
-      "url": "https://columbia-devfest-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 06 - 07, 2027",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        },
-        {
-          "id": 11,
-          "name": "Productivity"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>0</span>",
-      "prizes_counts": {
-        "cash": 0,
-        "other": 1
-      },
-      "registrations_count": 4,
-      "featured": false,
-      "organization_name": "Application Development Initiative (ADI)",
-      "winners_announced": false,
-      "submission_gallery_url": "https://columbia-devfest-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://columbia-devfest-2027.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1630,7 +1630,7 @@
     }
   ],
   "meta": {
-    "total_count": 55,
+    "total_count": 56,
     "per_page": 40,
     "fuzzy": false
   }
