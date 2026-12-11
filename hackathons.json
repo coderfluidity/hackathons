@@ -1,128 +1,6 @@
 {
   "hackathons": [
     {
-      "id": 32366,
-      "title": "Hack City – GDGC BATNA",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "dar ilm 4 batna "
-      },
-      "open_state": "open",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/154/387/datas/medium_square.png",
-      "analytics_identifier": "Hack City – GDGC BATNA (32366)",
-      "url": "https://hack-city-gdgc-batna.devpost.com/",
-      "time_left_to_submission": "about 13 hours left",
-      "submission_period_dates": "Dec 09 - 10, 2026",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 20,
-          "name": "E-commerce/Retail"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>0</span>",
-      "prizes_counts": {
-        "cash": 0,
-        "other": 1
-      },
-      "registrations_count": 6,
-      "featured": false,
-      "organization_name": "GDGC Batna",
-      "winners_announced": false,
-      "submission_gallery_url": "https://hack-city-gdgc-batna.devpost.com/project-gallery",
-      "start_a_submission_url": "https://hack-city-gdgc-batna.devpost.com/challenges/start_a_submission",
-      "invite_only": true,
-      "eligibility_requirement_invite_only_description": "gdgc participates only",
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32367,
-      "title": "Tether Caribe Hack 2026",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Universidad Americana, sede Cosmos"
-      },
-      "open_state": "open",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/154/536/datas/medium_square.jpeg",
-      "analytics_identifier": "Tether Caribe Hack 2026 (32367)",
-      "url": "https://tether-caribe-hack-2026.devpost.com/",
-      "time_left_to_submission": "about 15 hours left",
-      "submission_period_dates": "Dec 09 - 10, 2026",
-      "themes": [
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        },
-        {
-          "id": 13,
-          "name": "Social Good"
-        },
-        {
-          "id": 25,
-          "name": "Web"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>1,500</span>",
-      "prizes_counts": {
-        "cash": 2,
-        "other": 0
-      },
-      "registrations_count": 6,
-      "featured": false,
-      "organization_name": "Tether Caribe Hackathon",
-      "winners_announced": false,
-      "submission_gallery_url": "https://tether-caribe-hack-2026.devpost.com/project-gallery",
-      "start_a_submission_url": "https://tether-caribe-hack-2026.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32310,
-      "title": "Code of Law: The Legal Tech Hackathon",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "University College London"
-      },
-      "open_state": "open",
-      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "analytics_identifier": "Code of Law: The Legal Tech Hackathon (32310)",
-      "url": "https://ucl-legal-tech-hackathon.devpost.com/",
-      "time_left_to_submission": "about 15 hours left",
-      "submission_period_dates": "Dec 03 - 10, 2026",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        },
-        {
-          "id": 17,
-          "name": "Low/No Code"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>0</span>",
-      "prizes_counts": {
-        "cash": 0,
-        "other": 1
-      },
-      "registrations_count": 5,
-      "featured": false,
-      "organization_name": "UCL Data Science Society",
-      "winners_announced": false,
-      "submission_gallery_url": "https://ucl-legal-tech-hackathon.devpost.com/project-gallery",
-      "start_a_submission_url": "https://ucl-legal-tech-hackathon.devpost.com/challenges/start_a_submission",
-      "invite_only": true,
-      "eligibility_requirement_invite_only_description": "UCL students only",
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 31468,
       "title": "Open Sourcery F26 Showcase",
       "displayed_location": {
@@ -133,7 +11,7 @@
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/362/034/datas/medium_square.png",
       "analytics_identifier": "Open Sourcery F26 Showcase (31468)",
       "url": "https://open-sourcery-f26-showcase.devpost.com/",
-      "time_left_to_submission": "2 days left",
+      "time_left_to_submission": "about 19 hours left",
       "submission_period_dates": "Dec 04 - 11, 2026",
       "themes": [
         {
@@ -188,7 +66,7 @@
         "cash": 9,
         "other": 1
       },
-      "registrations_count": 624,
+      "registrations_count": 642,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -283,6 +161,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 31918,
+      "title": "HackTCNJ 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "The College of New Jersey "
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/729/239/datas/medium_square.png",
+      "analytics_identifier": "HackTCNJ 2027 (31918)",
+      "url": "https://hacktcnj-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Feb 27 - 28, 2027",
+      "themes": [
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        },
+        {
+          "id": 9,
+          "name": "Cybersecurity"
+        },
+        {
+          "id": 18,
+          "name": "Design"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>0</span>",
+      "prizes_counts": {
+        "cash": 0,
+        "other": 1
+      },
+      "registrations_count": 62,
+      "featured": false,
+      "organization_name": "HackTCNJ",
+      "winners_announced": false,
+      "submission_gallery_url": "https://hacktcnj-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://hacktcnj-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 31722,
       "title": "DeveloperWeek New York 2027 Hackathon",
       "displayed_location": {
@@ -314,7 +234,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 60,
+      "registrations_count": 62,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -398,54 +318,12 @@
         "cash": 0,
         "other": 1
       },
-      "registrations_count": 51,
+      "registrations_count": 52,
       "featured": false,
       "organization_name": "Hoya Hacks",
       "winners_announced": false,
       "submission_gallery_url": "https://hoya-hacks-2027.devpost.com/project-gallery",
       "start_a_submission_url": "https://hoya-hacks-2027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 31918,
-      "title": "HackTCNJ 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "The College of New Jersey "
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/729/239/datas/medium_square.png",
-      "analytics_identifier": "HackTCNJ 2027 (31918)",
-      "url": "https://hacktcnj-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 27 - 28, 2027",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 9,
-          "name": "Cybersecurity"
-        },
-        {
-          "id": 18,
-          "name": "Design"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>0</span>",
-      "prizes_counts": {
-        "cash": 0,
-        "other": 1
-      },
-      "registrations_count": 48,
-      "featured": false,
-      "organization_name": "HackTCNJ",
-      "winners_announced": false,
-      "submission_gallery_url": "https://hacktcnj-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://hacktcnj-2027.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -482,7 +360,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 42,
+      "registrations_count": 43,
       "featured": false,
       "organization_name": "HKN (Eta Kappa Nu)",
       "winners_announced": false,
@@ -646,12 +524,54 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 28,
+      "registrations_count": 29,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
       "submission_gallery_url": "https://devnetwork-api-hackathon-2027.devpost.com/project-gallery",
       "start_a_submission_url": "https://devnetwork-api-hackathon-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32320,
+      "title": "Interloop AI Hackathon",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Gurugram, Delhi NCR (Exact Venue TBA)"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/122/197/datas/medium_square.png",
+      "analytics_identifier": "Interloop AI Hackathon (32320)",
+      "url": "https://interloop-ai-hackathon.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 01 - 07, 2027",
+      "themes": [
+        {
+          "id": 9,
+          "name": "Cybersecurity"
+        },
+        {
+          "id": 20,
+          "name": "E-commerce/Retail"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        }
+      ],
+      "prize_amount": "₹ <span data-currency-value>65,000</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 24,
+      "featured": false,
+      "organization_name": "Interloop Consulting",
+      "winners_announced": false,
+      "submission_gallery_url": "https://interloop-ai-hackathon.devpost.com/project-gallery",
+      "start_a_submission_url": "https://interloop-ai-hackathon.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -686,9 +606,9 @@
       "prize_amount": "$CAD <span data-currency-value>100</span>",
       "prizes_counts": {
         "cash": 1,
-        "other": 6
+        "other": 0
       },
-      "registrations_count": 21,
+      "registrations_count": 23,
       "featured": false,
       "organization_name": "Absolute Robotics #4308",
       "winners_announced": false,
@@ -730,7 +650,7 @@
         "cash": 0,
         "other": 7
       },
-      "registrations_count": 20,
+      "registrations_count": 23,
       "featured": false,
       "organization_name": "Drexel IEEE",
       "winners_announced": false,
@@ -764,7 +684,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 20,
+      "registrations_count": 21,
       "featured": false,
       "organization_name": "Hook Em Hacks",
       "winners_announced": false,
@@ -817,43 +737,43 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 32320,
-      "title": "Interloop AI Hackathon",
+      "id": 31674,
+      "title": "Ticket to Hack 2027 @ UVA",
       "displayed_location": {
         "icon": "map-marker-alt",
-        "location": "Gurugram, Delhi NCR (Exact Venue TBA)"
+        "location": "Rice Hall"
       },
       "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/122/197/datas/medium_square.png",
-      "analytics_identifier": "Interloop AI Hackathon (32320)",
-      "url": "https://interloop-ai-hackathon.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/625/288/datas/medium_square.png",
+      "analytics_identifier": "Ticket to Hack 2027 @ UVA (31674)",
+      "url": "https://ticket-to-hack.devpost.com/",
       "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 01 - 07, 2027",
+      "submission_period_dates": "Feb 20 - 21, 2027",
       "themes": [
         {
-          "id": 9,
-          "name": "Cybersecurity"
+          "id": 23,
+          "name": "Beginner Friendly"
         },
         {
-          "id": 20,
-          "name": "E-commerce/Retail"
+          "id": 15,
+          "name": "Music/Art"
         },
         {
-          "id": 6,
-          "name": "Machine Learning/AI"
+          "id": 11,
+          "name": "Productivity"
         }
       ],
-      "prize_amount": "₹ <span data-currency-value>65,000</span>",
+      "prize_amount": "$<span data-currency-value>0</span>",
       "prizes_counts": {
-        "cash": 1,
-        "other": 0
+        "cash": 0,
+        "other": 1
       },
-      "registrations_count": 18,
+      "registrations_count": 17,
       "featured": false,
-      "organization_name": "Interloop Consulting",
+      "organization_name": "university of virginia",
       "winners_announced": false,
-      "submission_gallery_url": "https://interloop-ai-hackathon.devpost.com/project-gallery",
-      "start_a_submission_url": "https://interloop-ai-hackathon.devpost.com/challenges/start_a_submission",
+      "submission_gallery_url": "https://ticket-to-hack.devpost.com/project-gallery",
+      "start_a_submission_url": "https://ticket-to-hack.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -896,48 +816,6 @@
       "winners_announced": false,
       "submission_gallery_url": "https://youtube-automation-hackathon.devpost.com/project-gallery",
       "start_a_submission_url": "https://youtube-automation-hackathon.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 31674,
-      "title": "Ticket to Hack 2027 @ UVA",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Rice Hall"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/625/288/datas/medium_square.png",
-      "analytics_identifier": "Ticket to Hack 2027 @ UVA (31674)",
-      "url": "https://ticket-to-hack.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 20 - 21, 2027",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 15,
-          "name": "Music/Art"
-        },
-        {
-          "id": 11,
-          "name": "Productivity"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>0</span>",
-      "prizes_counts": {
-        "cash": 0,
-        "other": 1
-      },
-      "registrations_count": 13,
-      "featured": false,
-      "organization_name": "university of virginia",
-      "winners_announced": false,
-      "submission_gallery_url": "https://ticket-to-hack.devpost.com/project-gallery",
-      "start_a_submission_url": "https://ticket-to-hack.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1096,7 +974,7 @@
         "cash": 3,
         "other": 0
       },
-      "registrations_count": 11,
+      "registrations_count": 12,
       "featured": false,
       "organization_name": "Caitlin Carter",
       "winners_announced": false,
@@ -1141,6 +1019,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 31290,
+      "title": "NSH @RPI 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "RPI DCC "
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/283/061/datas/medium_square.png",
+      "analytics_identifier": "NSH @RPI 2027 (31290)",
+      "url": "https://nsh-rpi-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 30 - 31, 2027",
+      "themes": [
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        },
+        {
+          "id": 11,
+          "name": "Productivity"
+        },
+        {
+          "id": 13,
+          "name": "Social Good"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>3,600</span>",
+      "prizes_counts": {
+        "cash": 8,
+        "other": 1
+      },
+      "registrations_count": 10,
+      "featured": false,
+      "organization_name": "NSBE-SHPE RPI",
+      "winners_announced": false,
+      "submission_gallery_url": "https://nsh-rpi-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://nsh-rpi-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 30418,
       "title": "RebelHacks 2027",
       "displayed_location": {
@@ -1178,48 +1098,6 @@
       "winners_announced": false,
       "submission_gallery_url": "https://rebelhacks-2027.devpost.com/project-gallery",
       "start_a_submission_url": "https://rebelhacks-2027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 31290,
-      "title": "NSH @RPI 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "RPI DCC "
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/283/061/datas/medium_square.png",
-      "analytics_identifier": "NSH @RPI 2027 (31290)",
-      "url": "https://nsh-rpi-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 30 - 31, 2027",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 11,
-          "name": "Productivity"
-        },
-        {
-          "id": 13,
-          "name": "Social Good"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>3,600</span>",
-      "prizes_counts": {
-        "cash": 8,
-        "other": 1
-      },
-      "registrations_count": 9,
-      "featured": false,
-      "organization_name": "NSBE-SHPE RPI",
-      "winners_announced": false,
-      "submission_gallery_url": "https://nsh-rpi-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://nsh-rpi-2027.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1431,6 +1309,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 32346,
+      "title": "DeFy'27",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "VIT Chennai"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/123/048/datas/medium_square.png",
+      "analytics_identifier": "DeFy'27 (32346)",
+      "url": "https://defy-27.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 08 - 10, 2027",
+      "themes": [
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        },
+        {
+          "id": 1,
+          "name": "Blockchain"
+        },
+        {
+          "id": 22,
+          "name": "Open Ended"
+        }
+      ],
+      "prize_amount": "₹ <span data-currency-value>100,000</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 3
+      },
+      "registrations_count": 6,
+      "featured": false,
+      "organization_name": "VIT Chennai",
+      "winners_announced": false,
+      "submission_gallery_url": "https://defy-27.devpost.com/project-gallery",
+      "start_a_submission_url": "https://defy-27.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 32293,
       "title": "Columbia DevFest 2027",
       "displayed_location": {
@@ -1553,6 +1473,82 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 30802,
+      "title": "BisonHacks 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Howard University School of Business"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/942/393/datas/medium_square.png",
+      "analytics_identifier": "BisonHacks 2027 (30802)",
+      "url": "https://bisonhacks-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Feb 20 - 21, 2027",
+      "themes": [
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        },
+        {
+          "id": 13,
+          "name": "Social Good"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>0</span>",
+      "prizes_counts": {
+        "cash": 0,
+        "other": 1
+      },
+      "registrations_count": 5,
+      "featured": false,
+      "organization_name": "Howard University",
+      "winners_announced": false,
+      "submission_gallery_url": "https://bisonhacks-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://bisonhacks-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32305,
+      "title": "Algosoup FDE Hackathon",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Corgi Cafe"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/780/datas/medium_square.png",
+      "analytics_identifier": "Algosoup FDE Hackathon (32305)",
+      "url": "https://algosoup-fde-hackathon.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Dec 13, 2026",
+      "themes": [
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        },
+        {
+          "id": 11,
+          "name": "Productivity"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>0</span>",
+      "prizes_counts": {
+        "cash": 0,
+        "other": 2
+      },
+      "registrations_count": 4,
+      "featured": false,
+      "organization_name": "Algosoup",
+      "winners_announced": false,
+      "submission_gallery_url": "https://algosoup-fde-hackathon.devpost.com/project-gallery",
+      "start_a_submission_url": "https://algosoup-fde-hackathon.devpost.com/challenges/start_a_submission",
+      "invite_only": true,
+      "eligibility_requirement_invite_only_description": "Confirmed Algosoup FDE Hackathon attendees",
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 31181,
       "title": "Business Battlefield 2027",
       "displayed_location": {
@@ -1581,8 +1577,8 @@
       ],
       "prize_amount": "$<span data-currency-value>0</span>",
       "prizes_counts": {
-        "cash": 1,
-        "other": 0
+        "cash": 0,
+        "other": 1
       },
       "registrations_count": 4,
       "featured": false,
@@ -1595,46 +1591,50 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 30802,
-      "title": "BisonHacks 2027",
+      "id": 32077,
+      "title": "Firebird Hacks 2027",
       "displayed_location": {
         "icon": "map-marker-alt",
-        "location": "Howard University School of Business"
+        "location": "Arcadia High School - Gym"
       },
       "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/942/393/datas/medium_square.png",
-      "analytics_identifier": "BisonHacks 2027 (30802)",
-      "url": "https://bisonhacks-2027.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/843/869/datas/medium_square.png",
+      "analytics_identifier": "Firebird Hacks 2027 (32077)",
+      "url": "https://firebird-hacks-32077.devpost.com/",
       "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 20 - 21, 2027",
+      "submission_period_dates": "Apr 17, 2027",
       "themes": [
         {
           "id": 23,
           "name": "Beginner Friendly"
         },
         {
-          "id": 13,
-          "name": "Social Good"
+          "id": 9,
+          "name": "Cybersecurity"
+        },
+        {
+          "id": 25,
+          "name": "Web"
         }
       ],
       "prize_amount": "$<span data-currency-value>0</span>",
       "prizes_counts": {
         "cash": 0,
-        "other": 1
+        "other": 9
       },
-      "registrations_count": 4,
+      "registrations_count": 3,
       "featured": false,
-      "organization_name": "Howard University",
+      "organization_name": "Arcadia High School",
       "winners_announced": false,
-      "submission_gallery_url": "https://bisonhacks-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://bisonhacks-2027.devpost.com/challenges/start_a_submission",
+      "submission_gallery_url": "https://firebird-hacks-32077.devpost.com/project-gallery",
+      "start_a_submission_url": "https://firebird-hacks-32077.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
     }
   ],
   "meta": {
-    "total_count": 61,
+    "total_count": 58,
     "per_page": 40,
     "fuzzy": false
   }
