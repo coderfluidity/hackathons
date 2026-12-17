@@ -1,6 +1,48 @@
 {
   "hackathons": [
     {
+      "id": 32333,
+      "title": "U-Tec Hackathon Gamma",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Bharatpur-11, Chitwan"
+      },
+      "open_state": "open",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/099/869/datas/medium_square.png",
+      "analytics_identifier": "U-Tec Hackathon Gamma (32333)",
+      "url": "https://u-tec-hackathon-gamma.devpost.com/",
+      "time_left_to_submission": "1 day left",
+      "submission_period_dates": "Dec 17 - 18, 2026",
+      "themes": [
+        {
+          "id": 19,
+          "name": "Education"
+        },
+        {
+          "id": 16,
+          "name": "Health"
+        },
+        {
+          "id": 13,
+          "name": "Social Good"
+        }
+      ],
+      "prize_amount": "₹ <span data-currency-value>100,000</span>",
+      "prizes_counts": {
+        "cash": 3,
+        "other": 0
+      },
+      "registrations_count": 30,
+      "featured": false,
+      "organization_name": "United Technical College",
+      "winners_announced": false,
+      "submission_gallery_url": "https://u-tec-hackathon-gamma.devpost.com/project-gallery",
+      "start_a_submission_url": "https://u-tec-hackathon-gamma.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 30463,
       "title": "DeveloperWeek 2027 Hackathon",
       "displayed_location": {
@@ -29,15 +71,57 @@
       ],
       "prize_amount": "$<span data-currency-value>11,000</span>",
       "prizes_counts": {
-        "cash": 1,
-        "other": 0
+        "cash": 9,
+        "other": 1
       },
-      "registrations_count": 763,
+      "registrations_count": 777,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
       "submission_gallery_url": "https://developerweek-2027-hackathon.devpost.com/project-gallery",
       "start_a_submission_url": "https://developerweek-2027-hackathon.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 31918,
+      "title": "HackTCNJ 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "The College of New Jersey "
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/729/239/datas/medium_square.png",
+      "analytics_identifier": "HackTCNJ 2027 (31918)",
+      "url": "https://hacktcnj-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Feb 27 - 28, 2027",
+      "themes": [
+        {
+          "id": 23,
+          "name": "Beginner Friendly"
+        },
+        {
+          "id": 9,
+          "name": "Cybersecurity"
+        },
+        {
+          "id": 18,
+          "name": "Design"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>0</span>",
+      "prizes_counts": {
+        "cash": 0,
+        "other": 1
+      },
+      "registrations_count": 92,
+      "featured": false,
+      "organization_name": "HackTCNJ",
+      "winners_announced": false,
+      "submission_gallery_url": "https://hacktcnj-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://hacktcnj-2027.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -85,48 +169,6 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 31918,
-      "title": "HackTCNJ 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "The College of New Jersey "
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/729/239/datas/medium_square.png",
-      "analytics_identifier": "HackTCNJ 2027 (31918)",
-      "url": "https://hacktcnj-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 27 - 28, 2027",
-      "themes": [
-        {
-          "id": 23,
-          "name": "Beginner Friendly"
-        },
-        {
-          "id": 9,
-          "name": "Cybersecurity"
-        },
-        {
-          "id": 18,
-          "name": "Design"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>0</span>",
-      "prizes_counts": {
-        "cash": 0,
-        "other": 1
-      },
-      "registrations_count": 86,
-      "featured": false,
-      "organization_name": "HackTCNJ",
-      "winners_announced": false,
-      "submission_gallery_url": "https://hacktcnj-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://hacktcnj-2027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 31141,
       "title": "HackStorm 3.0: Sense, Think and Act",
       "displayed_location": {
@@ -158,7 +200,7 @@
         "cash": 3,
         "other": 0
       },
-      "registrations_count": 78,
+      "registrations_count": 79,
       "featured": false,
       "organization_name": "HackStorm",
       "winners_announced": false,
@@ -200,7 +242,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 75,
+      "registrations_count": 77,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -242,7 +284,7 @@
         "cash": 2,
         "other": 1
       },
-      "registrations_count": 63,
+      "registrations_count": 65,
       "featured": false,
       "organization_name": "Interloop Consulting",
       "winners_announced": false,
@@ -284,7 +326,7 @@
         "cash": 0,
         "other": 1
       },
-      "registrations_count": 56,
+      "registrations_count": 57,
       "featured": false,
       "organization_name": "Hoya Hacks",
       "winners_announced": false,
@@ -326,7 +368,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 55,
+      "registrations_count": 56,
       "featured": false,
       "organization_name": "BearHacks",
       "winners_announced": false,
@@ -348,7 +390,7 @@
       "analytics_identifier": "H.A.R.D. Hack 2027 (30163)",
       "url": "https://h-a-r-d-hack-2027.devpost.com/",
       "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 30 - 31, 2027",
+      "submission_period_dates": "Jan 23 - 24, 2027",
       "themes": [
         {
           "id": 23,
@@ -463,6 +505,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 32377,
+      "title": "Moss Inference Hackathon (Bengaluru Edition)",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "OJone Building, Bengaluru. "
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/164/517/datas/medium_square.jpeg",
+      "analytics_identifier": "Moss Inference Hackathon (Bengaluru Edition) (32377)",
+      "url": "https://moss-inference-hackathon-blb.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 13 - 19, 2027",
+      "themes": [
+        {
+          "id": 28,
+          "name": "Databases"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        },
+        {
+          "id": 27,
+          "name": "Robotic Process Automation"
+        }
+      ],
+      "prize_amount": "₹ <span data-currency-value>50,000</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 40,
+      "featured": false,
+      "organization_name": "Moss",
+      "winners_announced": false,
+      "submission_gallery_url": "https://moss-inference-hackathon-blb.devpost.com/project-gallery",
+      "start_a_submission_url": "https://moss-inference-hackathon-blb.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 32082,
       "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
       "displayed_location": {
@@ -494,7 +578,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 38,
+      "registrations_count": 39,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -536,7 +620,7 @@
         "cash": 0,
         "other": 7
       },
-      "registrations_count": 35,
+      "registrations_count": 36,
       "featured": false,
       "organization_name": "Drexel IEEE",
       "winners_announced": false,
@@ -585,48 +669,6 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 32377,
-      "title": "Moss Inference Hackathon (Bengaluru Edition)",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "OJone Building, Bengaluru. "
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/164/517/datas/medium_square.jpeg",
-      "analytics_identifier": "Moss Inference Hackathon (Bengaluru Edition) (32377)",
-      "url": "https://moss-inference-hackathon-blb.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 13 - 19, 2027",
-      "themes": [
-        {
-          "id": 28,
-          "name": "Databases"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        },
-        {
-          "id": 27,
-          "name": "Robotic Process Automation"
-        }
-      ],
-      "prize_amount": "₹ <span data-currency-value>50,000</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 32,
-      "featured": false,
-      "organization_name": "Moss",
-      "winners_announced": false,
-      "submission_gallery_url": "https://moss-inference-hackathon-blb.devpost.com/project-gallery",
-      "start_a_submission_url": "https://moss-inference-hackathon-blb.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 32346,
       "title": "DeFy'27",
       "displayed_location": {
@@ -658,7 +700,7 @@
         "cash": 1,
         "other": 3
       },
-      "registrations_count": 25,
+      "registrations_count": 29,
       "featured": false,
       "organization_name": "VIT Chennai",
       "winners_announced": false,
@@ -734,7 +776,7 @@
         "cash": 0,
         "other": 6
       },
-      "registrations_count": 21,
+      "registrations_count": 22,
       "featured": false,
       "organization_name": "Butt Networks",
       "winners_announced": false,
@@ -868,6 +910,48 @@
       "start_a_submission_url": "https://forgehacks-biztech.devpost.com/challenges/start_a_submission",
       "invite_only": true,
       "eligibility_requirement_invite_only_description": "Public registration is not open yet.",
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32027,
+      "title": "Civic Hacks 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Boston University- CDS"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "analytics_identifier": "Civic Hacks 2027 (32027)",
+      "url": "https://civic-hacks-2027-32027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Feb 20 - 21, 2027",
+      "themes": [
+        {
+          "id": 28,
+          "name": "Databases"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        },
+        {
+          "id": 25,
+          "name": "Web"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>300</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 16,
+      "featured": false,
+      "organization_name": "BU Spark!",
+      "winners_announced": false,
+      "submission_gallery_url": "https://civic-hacks-2027-32027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://civic-hacks-2027-32027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
     },
     {
@@ -1035,48 +1119,6 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 32027,
-      "title": "Civic Hacks 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Boston University- CDS"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "analytics_identifier": "Civic Hacks 2027 (32027)",
-      "url": "https://civic-hacks-2027-32027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 20 - 21, 2027",
-      "themes": [
-        {
-          "id": 28,
-          "name": "Databases"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        },
-        {
-          "id": 25,
-          "name": "Web"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>300</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 15,
-      "featured": false,
-      "organization_name": "BU Spark!",
-      "winners_announced": false,
-      "submission_gallery_url": "https://civic-hacks-2027-32027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://civic-hacks-2027-32027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 31290,
       "title": "NSH @RPI 2027",
       "displayed_location": {
@@ -1108,7 +1150,7 @@
         "cash": 8,
         "other": 1
       },
-      "registrations_count": 14,
+      "registrations_count": 15,
       "featured": false,
       "organization_name": "NSBE-SHPE RPI",
       "winners_announced": false,
@@ -1150,7 +1192,7 @@
         "cash": 0,
         "other": 1
       },
-      "registrations_count": 13,
+      "registrations_count": 14,
       "featured": false,
       "organization_name": "Application Development Initiative (ADI)",
       "winners_announced": false,
@@ -1184,7 +1226,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 12,
+      "registrations_count": 13,
       "featured": false,
       "organization_name": "Inference Labs",
       "winners_announced": false,
@@ -1195,43 +1237,43 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 32333,
-      "title": "U-Tec Hackathon Gamma",
+      "id": 32387,
+      "title": "Agora Edtech Sprint (HCM)",
       "displayed_location": {
         "icon": "map-marker-alt",
-        "location": "Bharatpur-11, Chitwan"
+        "location": "Vietnam"
       },
       "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/099/869/datas/medium_square.png",
-      "analytics_identifier": "U-Tec Hackathon Gamma (32333)",
-      "url": "https://u-tec-hackathon-gamma.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/182/325/datas/medium_square.png",
+      "analytics_identifier": "Agora Edtech Sprint (HCM) (32387)",
+      "url": "https://agora-edtech-sprint-hcm.devpost.com/",
       "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Dec 17 - 18, 2026",
+      "submission_period_dates": "Dec 22 - 28, 2026",
       "themes": [
         {
-          "id": 19,
-          "name": "Education"
+          "id": 10,
+          "name": "Communication"
         },
         {
-          "id": 16,
-          "name": "Health"
+          "id": 2,
+          "name": "DevOps"
         },
         {
-          "id": 13,
-          "name": "Social Good"
+          "id": 25,
+          "name": "Web"
         }
       ],
-      "prize_amount": "₹ <span data-currency-value>100,000</span>",
+      "prize_amount": "$<span data-currency-value>8,000</span>",
       "prizes_counts": {
-        "cash": 1,
+        "cash": 2,
         "other": 0
       },
-      "registrations_count": 11,
+      "registrations_count": 12,
       "featured": false,
-      "organization_name": "United Technical College",
+      "organization_name": "VisionTech",
       "winners_announced": false,
-      "submission_gallery_url": "https://u-tec-hackathon-gamma.devpost.com/project-gallery",
-      "start_a_submission_url": "https://u-tec-hackathon-gamma.devpost.com/challenges/start_a_submission",
+      "submission_gallery_url": "https://agora-edtech-sprint-hcm.devpost.com/project-gallery",
+      "start_a_submission_url": "https://agora-edtech-sprint-hcm.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1274,48 +1316,6 @@
       "winners_announced": false,
       "submission_gallery_url": "https://spartahack-12.devpost.com/project-gallery",
       "start_a_submission_url": "https://spartahack-12.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32387,
-      "title": "Agora Edtech Sprint (HCM)",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Vietnam"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/182/325/datas/medium_square.png",
-      "analytics_identifier": "Agora Edtech Sprint (HCM) (32387)",
-      "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Dec 22 - 28, 2026",
-      "themes": [
-        {
-          "id": 10,
-          "name": "Communication"
-        },
-        {
-          "id": 2,
-          "name": "DevOps"
-        },
-        {
-          "id": 25,
-          "name": "Web"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>8,000</span>",
-      "prizes_counts": {
-        "cash": 2,
-        "other": 0
-      },
-      "registrations_count": 9,
-      "featured": false,
-      "organization_name": "VisionTech",
-      "winners_announced": false,
-      "submission_gallery_url": "https://agora-edtech-sprint-hcm.devpost.com/project-gallery",
-      "start_a_submission_url": "https://agora-edtech-sprint-hcm.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1469,7 +1469,7 @@
           "name": "Social Good"
         }
       ],
-      "prize_amount": "$<span data-currency-value>9,112</span>",
+      "prize_amount": "$<span data-currency-value>9,934</span>",
       "prizes_counts": {
         "cash": 7,
         "other": 0
@@ -1603,50 +1603,50 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 31181,
-      "title": "Business Battlefield 2027",
+      "id": 30119,
+      "title": "CruzHacks 2027",
       "displayed_location": {
         "icon": "map-marker-alt",
-        "location": " Virginia De Land Theatre"
+        "location": "UC Santa Cruz - Stevenson Event Center"
       },
       "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/565/339/datas/medium_square.png",
-      "analytics_identifier": "Business Battlefield 2027 (31181)",
-      "url": "https://business-battkefuekd.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/184/266/datas/medium_square.png",
+      "analytics_identifier": "CruzHacks 2027 (30119)",
+      "url": "https://cruzhacks27.devpost.com/",
       "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 20, 2027",
+      "submission_period_dates": "Jan 16 - 17, 2027",
       "themes": [
         {
-          "id": 17,
-          "name": "Low/No Code"
+          "id": 23,
+          "name": "Beginner Friendly"
         },
         {
-          "id": 8,
-          "name": "Voice skills"
+          "id": 6,
+          "name": "Machine Learning/AI"
         },
         {
-          "id": 18,
-          "name": "Design"
+          "id": 13,
+          "name": "Social Good"
         }
       ],
-      "prize_amount": "$<span data-currency-value>0</span>",
+      "prize_amount": "$<span data-currency-value>80,000</span>",
       "prizes_counts": {
-        "cash": 0,
-        "other": 1
+        "cash": 1,
+        "other": 0
       },
       "registrations_count": 5,
       "featured": false,
-      "organization_name": "Stripe",
+      "organization_name": "CruzHacks",
       "winners_announced": false,
-      "submission_gallery_url": "https://business-battkefuekd.devpost.com/project-gallery",
-      "start_a_submission_url": "https://business-battkefuekd.devpost.com/challenges/start_a_submission",
+      "submission_gallery_url": "https://cruzhacks27.devpost.com/project-gallery",
+      "start_a_submission_url": "https://cruzhacks27.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
     }
   ],
   "meta": {
-    "total_count": 60,
+    "total_count": 62,
     "per_page": 40,
     "fuzzy": false
   }
