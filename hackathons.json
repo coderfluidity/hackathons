@@ -11,7 +11,7 @@
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/182/325/datas/medium_square.png",
       "analytics_identifier": "Agora Edtech Sprint (HCM) (32387)",
       "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-      "time_left_to_submission": "2 days left",
+      "time_left_to_submission": "1 day left",
       "submission_period_dates": "Dec 22 - 28, 2026",
       "themes": [
         {
@@ -32,7 +32,7 @@
         "cash": 2,
         "other": 0
       },
-      "registrations_count": 184,
+      "registrations_count": 217,
       "featured": false,
       "organization_name": "VisionTech",
       "winners_announced": false,
@@ -53,8 +53,8 @@
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/268/826/datas/medium_square.jpeg",
       "analytics_identifier": "CodeStorm Karachi - Hack Day 2026 (32408)",
       "url": "https://codestorm-karachi-hack-day.devpost.com/",
-      "time_left_to_submission": "about 4 hours left",
-      "submission_period_dates": "Dec 22 - 26, 2026",
+      "time_left_to_submission": "about 15 hours left",
+      "submission_period_dates": "Dec 22 - 28, 2026",
       "themes": [
         {
           "id": 7,
@@ -74,7 +74,7 @@
         "cash": 1,
         "other": 3
       },
-      "registrations_count": 68,
+      "registrations_count": 75,
       "featured": false,
       "organization_name": "MLH",
       "winners_announced": false,
@@ -116,54 +116,12 @@
         "cash": 11,
         "other": 1
       },
-      "registrations_count": 1106,
+      "registrations_count": 1162,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
       "submission_gallery_url": "https://developerweek-2027-hackathon.devpost.com/project-gallery",
       "start_a_submission_url": "https://developerweek-2027-hackathon.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32377,
-      "title": "Moss Inference Hackathon (Bengaluru Edition)",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "OJone Building, Bengaluru. "
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/164/517/datas/medium_square.jpeg",
-      "analytics_identifier": "Moss Inference Hackathon (Bengaluru Edition) (32377)",
-      "url": "https://moss-inference-hackathon-blb.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 13 - 19, 2027",
-      "themes": [
-        {
-          "id": 28,
-          "name": "Databases"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        },
-        {
-          "id": 27,
-          "name": "Robotic Process Automation"
-        }
-      ],
-      "prize_amount": "₹ <span data-currency-value>50,000</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 108,
-      "featured": false,
-      "organization_name": "Moss",
-      "winners_announced": false,
-      "submission_gallery_url": "https://moss-inference-hackathon-blb.devpost.com/project-gallery",
-      "start_a_submission_url": "https://moss-inference-hackathon-blb.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -200,12 +158,54 @@
         "cash": 2,
         "other": 1
       },
-      "registrations_count": 107,
+      "registrations_count": 115,
       "featured": false,
       "organization_name": "Interloop Consulting",
       "winners_announced": false,
       "submission_gallery_url": "https://interloop-ai-hackathon.devpost.com/project-gallery",
       "start_a_submission_url": "https://interloop-ai-hackathon.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32377,
+      "title": "Moss Inference Hackathon (Bengaluru Edition)",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "OJone Building, Bengaluru. "
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/164/517/datas/medium_square.jpeg",
+      "analytics_identifier": "Moss Inference Hackathon (Bengaluru Edition) (32377)",
+      "url": "https://moss-inference-hackathon-blb.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 13 - 19, 2027",
+      "themes": [
+        {
+          "id": 28,
+          "name": "Databases"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        },
+        {
+          "id": 27,
+          "name": "Robotic Process Automation"
+        }
+      ],
+      "prize_amount": "₹ <span data-currency-value>50,000</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 114,
+      "featured": false,
+      "organization_name": "Moss",
+      "winners_announced": false,
+      "submission_gallery_url": "https://moss-inference-hackathon-blb.devpost.com/project-gallery",
+      "start_a_submission_url": "https://moss-inference-hackathon-blb.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -242,7 +242,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 101,
+      "registrations_count": 105,
       "featured": false,
       "organization_name": "DevNetwork",
       "winners_announced": false,
@@ -410,7 +410,7 @@
         "cash": 0,
         "other": 6
       },
-      "registrations_count": 64,
+      "registrations_count": 71,
       "featured": false,
       "organization_name": "Butt Networks",
       "winners_announced": false,
@@ -450,9 +450,9 @@
       "prize_amount": "₹ <span data-currency-value>100,000</span>",
       "prizes_counts": {
         "cash": 1,
-        "other": 3
+        "other": 0
       },
-      "registrations_count": 61,
+      "registrations_count": 62,
       "featured": false,
       "organization_name": "VIT Chennai",
       "winners_announced": false,
@@ -547,6 +547,48 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 32082,
+      "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Santa Clara Convention Center and Online"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/045/891/datas/medium_square.jpg",
+      "analytics_identifier": "DevNetwork [API + Cloud + AI] Hackathon 2027 (32082)",
+      "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Sep 03 - 10, 2027",
+      "themes": [
+        {
+          "id": 7,
+          "name": "IoT"
+        },
+        {
+          "id": 17,
+          "name": "Low/No Code"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        }
+      ],
+      "prize_amount": "$<span data-currency-value>12,500</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 55,
+      "featured": false,
+      "organization_name": "DevNetwork",
+      "winners_announced": false,
+      "submission_gallery_url": "https://devnetwork-api-hackathon-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://devnetwork-api-hackathon-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 30163,
       "title": "H.A.R.D. Hack 2027",
       "displayed_location": {
@@ -589,48 +631,6 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 32082,
-      "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Santa Clara Convention Center and Online"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/045/891/datas/medium_square.jpg",
-      "analytics_identifier": "DevNetwork [API + Cloud + AI] Hackathon 2027 (32082)",
-      "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Sep 03 - 10, 2027",
-      "themes": [
-        {
-          "id": 7,
-          "name": "IoT"
-        },
-        {
-          "id": 17,
-          "name": "Low/No Code"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        }
-      ],
-      "prize_amount": "$<span data-currency-value>12,500</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 53,
-      "featured": false,
-      "organization_name": "DevNetwork",
-      "winners_announced": false,
-      "submission_gallery_url": "https://devnetwork-api-hackathon-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://devnetwork-api-hackathon-2027.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 32081,
       "title": "DragonHacks 2027: Fire and Ice",
       "displayed_location": {
@@ -659,10 +659,10 @@
       ],
       "prize_amount": "$<span data-currency-value>0</span>",
       "prizes_counts": {
-        "cash": 0,
-        "other": 7
+        "cash": 1,
+        "other": 0
       },
-      "registrations_count": 49,
+      "registrations_count": 50,
       "featured": false,
       "organization_name": "Drexel IEEE",
       "winners_announced": false,
@@ -704,7 +704,7 @@
         "cash": 3,
         "other": 1
       },
-      "registrations_count": 47,
+      "registrations_count": 49,
       "featured": false,
       "organization_name": "Pennovation Works",
       "winners_announced": false,
@@ -746,7 +746,7 @@
         "cash": 0,
         "other": 1
       },
-      "registrations_count": 42,
+      "registrations_count": 43,
       "featured": false,
       "organization_name": "Mappi Studio",
       "winners_announced": false,
@@ -860,7 +860,7 @@
         "cash": 0,
         "other": 1
       },
-      "registrations_count": 23,
+      "registrations_count": 24,
       "featured": false,
       "organization_name": "Carnegie Mellon University Africa",
       "winners_announced": false,
@@ -908,6 +908,48 @@
       "winners_announced": false,
       "submission_gallery_url": "https://rebelhacks-2027.devpost.com/project-gallery",
       "start_a_submission_url": "https://rebelhacks-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 32304,
+      "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Highline Beta Hub"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/716/datas/medium_square.png",
+      "analytics_identifier": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0 (32304)",
+      "url": "https://atmhackathon.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Feb 21 - 28, 2027",
+      "themes": [
+        {
+          "id": 1,
+          "name": "Blockchain"
+        },
+        {
+          "id": 3,
+          "name": "Fintech"
+        },
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        }
+      ],
+      "prize_amount": "$CAD <span data-currency-value>2,223</span>",
+      "prizes_counts": {
+        "cash": 3,
+        "other": 0
+      },
+      "registrations_count": 22,
+      "featured": false,
+      "organization_name": "Caitlin Carter",
+      "winners_announced": false,
+      "submission_gallery_url": "https://atmhackathon.devpost.com/project-gallery",
+      "start_a_submission_url": "https://atmhackathon.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1034,48 +1076,6 @@
       "winners_announced": false,
       "submission_gallery_url": "https://ticket-to-hack.devpost.com/project-gallery",
       "start_a_submission_url": "https://ticket-to-hack.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 32304,
-      "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Highline Beta Hub"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/716/datas/medium_square.png",
-      "analytics_identifier": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0 (32304)",
-      "url": "https://atmhackathon.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Feb 21 - 28, 2027",
-      "themes": [
-        {
-          "id": 1,
-          "name": "Blockchain"
-        },
-        {
-          "id": 3,
-          "name": "Fintech"
-        },
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        }
-      ],
-      "prize_amount": "$CAD <span data-currency-value>2,223</span>",
-      "prizes_counts": {
-        "cash": 3,
-        "other": 0
-      },
-      "registrations_count": 21,
-      "featured": false,
-      "organization_name": "Caitlin Carter",
-      "winners_announced": false,
-      "submission_gallery_url": "https://atmhackathon.devpost.com/project-gallery",
-      "start_a_submission_url": "https://atmhackathon.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1245,6 +1245,40 @@
       "managed_by_devpost_badge": false
     },
     {
+      "id": 32102,
+      "title": "VisionHacks",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "Oakville, Canada"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/988/datas/medium_square.png",
+      "analytics_identifier": "VisionHacks (32102)",
+      "url": "https://visionhacks.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 30, 2027",
+      "themes": [
+        {
+          "id": 6,
+          "name": "Machine Learning/AI"
+        }
+      ],
+      "prize_amount": "$CAD <span data-currency-value>3,500</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 16,
+      "featured": false,
+      "organization_name": "Inference Labs",
+      "winners_announced": false,
+      "submission_gallery_url": "https://visionhacks.devpost.com/project-gallery",
+      "start_a_submission_url": "https://visionhacks.devpost.com/challenges/start_a_submission",
+      "invite_only": true,
+      "eligibility_requirement_invite_only_description": "Accepted hackers on visionhacks.com/apply!",
+      "managed_by_devpost_badge": false
+    },
+    {
       "id": 30885,
       "title": "hacks test",
       "displayed_location": {
@@ -1287,40 +1321,6 @@
       "managed_by_devpost_badge": false
     },
     {
-      "id": 32102,
-      "title": "VisionHacks",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "Oakville, Canada"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/988/datas/medium_square.png",
-      "analytics_identifier": "VisionHacks (32102)",
-      "url": "https://visionhacks.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 30, 2027",
-      "themes": [
-        {
-          "id": 6,
-          "name": "Machine Learning/AI"
-        }
-      ],
-      "prize_amount": "$CAD <span data-currency-value>3,500</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 15,
-      "featured": false,
-      "organization_name": "Inference Labs",
-      "winners_announced": false,
-      "submission_gallery_url": "https://visionhacks.devpost.com/project-gallery",
-      "start_a_submission_url": "https://visionhacks.devpost.com/challenges/start_a_submission",
-      "invite_only": true,
-      "eligibility_requirement_invite_only_description": "Accepted hackers on visionhacks.com/apply!",
-      "managed_by_devpost_badge": false
-    },
-    {
       "id": 30119,
       "title": "CruzHacks 2027",
       "displayed_location": {
@@ -1352,7 +1352,7 @@
         "cash": 1,
         "other": 0
       },
-      "registrations_count": 12,
+      "registrations_count": 14,
       "featured": false,
       "organization_name": "CruzHacks",
       "winners_announced": false,
@@ -1442,6 +1442,48 @@
       "winners_announced": false,
       "submission_gallery_url": "https://build-for-illinois-2027.devpost.com/project-gallery",
       "start_a_submission_url": "https://build-for-illinois-2027.devpost.com/challenges/start_a_submission",
+      "invite_only": false,
+      "eligibility_requirement_invite_only_description": null,
+      "managed_by_devpost_badge": false
+    },
+    {
+      "id": 30402,
+      "title": "nwHacks 2027",
+      "displayed_location": {
+        "icon": "map-marker-alt",
+        "location": "UBC LSI Life Sciences Institute"
+      },
+      "open_state": "upcoming",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/963/112/datas/medium_square.png",
+      "analytics_identifier": "nwHacks 2027 (30402)",
+      "url": "https://nwhacks-2027.devpost.com/",
+      "time_left_to_submission": "Upcoming",
+      "submission_period_dates": "Jan 16 - 17, 2027",
+      "themes": [
+        {
+          "id": 25,
+          "name": "Web"
+        },
+        {
+          "id": 22,
+          "name": "Open Ended"
+        },
+        {
+          "id": 13,
+          "name": "Social Good"
+        }
+      ],
+      "prize_amount": "$CAD <span data-currency-value>1,000</span>",
+      "prizes_counts": {
+        "cash": 1,
+        "other": 0
+      },
+      "registrations_count": 10,
+      "featured": false,
+      "organization_name": "nwPlus",
+      "winners_announced": false,
+      "submission_gallery_url": "https://nwhacks-2027.devpost.com/project-gallery",
+      "start_a_submission_url": "https://nwhacks-2027.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
@@ -1564,48 +1606,6 @@
       "winners_announced": false,
       "submission_gallery_url": "https://qtigertracex.devpost.com/project-gallery",
       "start_a_submission_url": "https://qtigertracex.devpost.com/challenges/start_a_submission",
-      "invite_only": false,
-      "eligibility_requirement_invite_only_description": null,
-      "managed_by_devpost_badge": false
-    },
-    {
-      "id": 30402,
-      "title": "nwHacks 2027",
-      "displayed_location": {
-        "icon": "map-marker-alt",
-        "location": "UBC LSI Life Sciences Institute"
-      },
-      "open_state": "upcoming",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/963/112/datas/medium_square.png",
-      "analytics_identifier": "nwHacks 2027 (30402)",
-      "url": "https://nwhacks-2027.devpost.com/",
-      "time_left_to_submission": "Upcoming",
-      "submission_period_dates": "Jan 16 - 17, 2027",
-      "themes": [
-        {
-          "id": 25,
-          "name": "Web"
-        },
-        {
-          "id": 22,
-          "name": "Open Ended"
-        },
-        {
-          "id": 13,
-          "name": "Social Good"
-        }
-      ],
-      "prize_amount": "$CAD <span data-currency-value>1,000</span>",
-      "prizes_counts": {
-        "cash": 1,
-        "other": 0
-      },
-      "registrations_count": 9,
-      "featured": false,
-      "organization_name": "nwPlus",
-      "winners_announced": false,
-      "submission_gallery_url": "https://nwhacks-2027.devpost.com/project-gallery",
-      "start_a_submission_url": "https://nwhacks-2027.devpost.com/challenges/start_a_submission",
       "invite_only": false,
       "eligibility_requirement_invite_only_description": null,
       "managed_by_devpost_badge": false
